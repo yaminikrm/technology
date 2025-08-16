@@ -144,7 +144,7 @@ html {
 
 @media (max-width: 768px) {
   .navbar-custom {
-    margin-bottom: 40px;
+    margin-bottom: 100px;
   }
   .nav-bar-white-container {
     height: auto;
@@ -2438,6 +2438,7 @@ BUZZ MITRA READ2 SECTION CSS
   margin-top: 5px;
   letter-spacing: 0.5px;
 }
+
 
 
 
